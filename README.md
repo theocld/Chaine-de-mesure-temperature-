@@ -65,7 +65,7 @@ Caractéristiques déduites :
 - **Usage en liquide** : IP65 protège des projections, pas de l'immersion. Le constructeur prévoit un doigt de gant ou un raccord à compression pour les liquides.
 - **Constante de temps** : non spécifiée par le constructeur.
 
-Source : fiche technique iOVEO 036HS01302, version 10/2026.
+Source : [fiche technique iOVEO 036HS01302, version 10/2026](https://www.electronicaembajadores.com/datos/pdf1/ss/sste/sstept100c.pdf)
 
 ### Module de conversion MAX31865
 
@@ -86,7 +86,7 @@ Source : fiche technique iOVEO 036HS01302, version 10/2026.
 | Détection de défauts | Sonde ouverte ou en court-circuit, entrées hors plage, surtension |
 | Alimentation de la carte | 3 à 5 V, régulateur 3,3 V intégré, adaptation de niveaux sur le SPI |
 
-Sources : [fiche technique MAX31865, rév. 3](https://www.makerguides.com/wp-content/uploads/2024/06/max31865-datasheet.pdf), [page produit Analog Devices](https://www.analog.com/en/products/max31865.html), [guide Adafruit](https://learn.adafruit.com/adafruit-max31865-rtd-pt100-amplifier).
+Sources : [fiche technique MAX31865, rév. 3](https://www.makerguides.com/wp-content/uploads/2024/06/max31865-datasheet.pdf)
 
 ### Carte d'acquisition
 
