@@ -113,7 +113,6 @@ Le module est relié au Pico par 6 fils sur plaque d'essai : 2 pour l'alimentati
 | CS | Sélection du module | Pico → module | 22 | GP17 | Bleu |
 | 3V3, RDY | Sortie régulateur, donnée prête | — | non connectées | — | — |
 
-La masse est prise sur la broche 23, l'une des huit masses du Pico.
 
 **Configuration 3 fils du module** : pont « 2/3 Wire » fermé à l'étain ; sur le pont « 24 3 », piste vers « 24 » coupée et pastille centrale reliée à « 3 ». Contrôle au multimètre en continuité. Le pont « 2 Wire » reste ouvert.
 
